@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIAKAROMAH. - Bake The Cookies</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Fredoka', sans-serif;
+            background-color: #FDF6ED;
+            color: #3D2317;
+        }
+        .btn-yellow {
+            background-color: #F9E036;
+            transition: all 0.3s ease;
+        }
+        .btn-yellow:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(249, 224, 54, 0.4);
+        }
+        .card-rounded {
+            border-radius: 40px;
+        }
+        .badge {
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="bg-[#6C5CE7] text-white text-center py-2 text-sm rounded-full mb-6 flex justify-between px-8">
+        <span>🍪 15% Off on $100+ Purchase</span>
+        <span>📬 Subscribe & Save 15%</span>
+        <span>🍪 15% Off on $100+ Purchase</span>
+    </div>
+
+    <header class="flex justify-between items-center mb-12">
+        <div class="text-3xl font-bold tracking-tighter">PIAKAROMAH<span class="text-orange-500">.</span></div>
+        <nav class="hidden md:flex space-x-8 font-semibold">
+            <a href="#" class="hover:text-orange-500">CAKE</a>
+            <a href="#" class="hover:text-orange-500">BAKERY ▾</a>
+            <a href="#" class="hover:text-orange-500">ABOUT US</a>
+            <a href="#" class="hover:text-orange-500">COOKIES ▾</a>
+            <a href="#" class="hover:text-orange-500">CONTACT</a>
+        </nav>
+        <div class="flex items-center space-x-4">
+            <button class="btn-yellow px-6 py-2 rounded-full font-bold uppercase text-sm">Start Baking</button>
+            <div class="bg-gray-200 p-2 rounded-full">🛒</div>
+        </div>
+    </header>
+
+    <main class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-white rounded-[50px] p-8 md:p-16 overflow-hidden relative">
+        <div class="z-10">
+            <div class="flex items-center space-x-2 mb-4">
+                <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-xs font-bold uppercase">Tasty</span>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-bold leading-none mb-6 italic uppercase">
+                PIA <span class="text-gray-300">BANGIL</span> JOS
+                <span class="inline-block bg-orange-500 text-white text-xs not-italic px-2 rounded-md align-middle">CRUNCHY</span>
+            </h1>
+            <p class="text-xl mb-4 font-semibold">PREMIUM BREAD AND COOKIES MADE FROM SCRATCH <span class="text-blue-400">• FRESH</span></p>
+            <p class="text-gray-500 mb-8 max-w-sm">We're literally obsessed with giving more of what you love!</p>
+            
+            <div class="flex items-center space-x-6">
+                <button class="btn-yellow px-8 py-4 rounded-full font-bold flex items-center">
+                    ORDER NOW <span class="ml-2">↗</span>
+                </button>
+                <a href="#" class="font-bold border-b-2 border-black">COOKING BLOG ></a>
+            </div>
+        </div>
+
+        <div class="relative">
+            <div class="bg-[#F9E036] w-full h-[400px] rounded-[100px] absolute -rotate-6 top-0"></div>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1000&auto=format&fit=crop" 
+                 alt="Bread" class="relative z-10 w-full h-[450px] object-cover rounded-[40px] shadow-2xl">
+        </div>
+    </main>
+
+    <section class="mt-20">
+        <div class="flex justify-between items-end mb-8">
+            <h2 class="text-4xl font-bold max-w-xs uppercase">Product we bake here daily -</h2>
+            <div class="grid grid-cols-3 gap-2">
+                <div class="bg-pink-100 p-2 rounded-full flex items-center space-x-2 px-4">
+                    <span class="font-bold text-xs">COOKIES</span>
+                    <span class="bg-black text-white rounded-full px-2 text-[10px]">12</span>
+                </div>
+                <div class="bg-blue-100 p-2 rounded-full flex items-center space-x-2 px-4">
+                    <span class="font-bold text-xs">CAKE</span>
+                    <span class="bg-black text-white rounded-full px-2 text-[10px]">27</span>
+                </div>
+                <div class="bg-purple-100 p-2 rounded-full flex items-center space-x-2 px-4">
+                    <span class="font-bold text-xs">BRETZEL</span>
+                    <span class="bg-black text-white rounded-full px-2 text-[10px]">8</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-orange-50 p-6 rounded-[40px] text-center">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=500&auto=format&fit=crop" class="w-32 h-32 mx-auto mb-4 rounded-full object-cover">
+                <h3 class="font-bold uppercase">Bagel With Seeds</h3>
+            </div>
+             <div class="bg-white p-6 rounded-[40px] text-center border">
+                <img src="https://images.unsplash.com/photo-1589367920969-ab8e050bdd04?q=80&w=500&auto=format&fit=crop" class="w-32 h-32 mx-auto mb-4 rounded-full object-cover">
+                <h3 class="font-bold uppercase">Sliced Piece Bread</h3>
+            </div>
+             <div class="bg-yellow-50 p-6 rounded-[40px] text-center">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=500&auto=format&fit=crop" class="w-32 h-32 mx-auto mb-4 rounded-full object-cover">
+                <h3 class="font-bold uppercase">Cookies Glucose</h3>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
